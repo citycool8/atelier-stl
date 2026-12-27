@@ -12,7 +12,9 @@ Catalogue de pièces à imprimer en 3D, réglables en millimètres. L'app calcul
 ## Vie privée
 
 - Aucun compte, cookie, outil de mesure ni publicité.
-- La page interdit au navigateur de contacter un autre serveur (Content-Security-Policy).
+- La page interdit au navigateur de contacter un autre serveur que celui de l'API de Claude (Content-Security-Policy), et n'appelle cette API que si tu enregistres ta clé puis appuies sur « Créer ».
+- La demande et la fiche de la pièce partent alors chez Anthropic. La clé reste dans la mémoire du navigateur de l'appareil. Elle n'est jamais dans ce dépôt.
+- Les liens vers Printables, MakerWorld et Thingiverse ouvrent ces sites, qui voient alors ton adresse IP.
 - Les réglages et les fichiers STL restent sur l'appareil.
 - GitHub, qui héberge les fichiers, enregistre l'adresse IP des visiteurs de GitHub Pages. Cela concerne la première ouverture, puis la recherche de mise à jour quand l'app s'ouvre avec une connexion. En mode avion, rien ne sort.
 
